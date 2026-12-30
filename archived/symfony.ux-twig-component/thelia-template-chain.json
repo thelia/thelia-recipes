@@ -1,0 +1,27 @@
+{
+  "manifests": {
+    "symfony/ux-twig-component": {
+      "manifest": {
+        "bundles": {
+          "Symfony\\UX\\TwigComponent\\TwigComponentBundle": ["all"]
+        },
+        "copy-from-recipe": {
+          "config/": "%CONFIG_DIR%/"
+        }
+      },
+      "files": {
+        "config/packages/twig_component.yaml": {
+          "contents": [
+            "twig_component:",
+            "  defaults:",
+            "    # Namespace & directory for components",
+            "    FlexyBundle\\Twig\\:",
+            "      name_prefix: Flexy"
+          ],
+          "executable": false
+        }
+      },
+      "ref": "thelia-template-chain"
+    }
+  }
+}
